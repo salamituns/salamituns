@@ -8,7 +8,7 @@ I work with the people doing the job to simplify the process, connect their tool
 
 ### What I'm building
 
-- **[Protexa](https://protexa.io)**: HIPAA compliance management for US Medicare-certified home-health agencies. Live.
+- **[Protexa](https://protexa.io)**: HIPAA compliance management for US Medicare-certified home-health agencies.
 - **[Kletraq](https://kletraq.com)** helps financial compliance teams investigate money laundering alerts, prepare suspicious activity reports and keep a record of each decision.
 - **[SubsurfaceOS](https://subsurfaceos.com)** helps buyers check a seller's oil and gas production forecasts against public records from nearby wells.
 
